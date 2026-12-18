@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Contribute } from "@/components/site/Contribute";
 import { Gallery } from "@/components/site/Gallery";
 import { Hero } from "@/components/site/Hero";
@@ -6,6 +7,12 @@ import { Pipeline } from "@/components/site/Pipeline";
 import { QuickStart } from "@/components/site/QuickStart";
 import { Status } from "@/components/site/Status";
 import { Story } from "@/components/site/Story";
+import { SITE_URL } from "@/lib/project";
+
+/** The public address is the canonical one, whichever host (preview, *.vercel.app) served it. */
+export const metadata: Metadata = {
+  alternates: { canonical: SITE_URL },
+};
 
 /**
  * The open-source project's front page, in the order a curious engineer needs it.

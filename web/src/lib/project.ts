@@ -11,6 +11,27 @@ export const REPO_URL = "https://github.com/bilalgurkansanli/BioSphereAI";
 /** Where the project page itself is published. */
 export const SITE_URL = "https://biosphere.bilalgurkansanli.com";
 
+/** The site's one-paragraph description: the meta description and the structured data's. */
+export const SITE_DESCRIPTION =
+  "Telefonla çekilen bir oda videosundan 8K'ya kadar 360° panorama, odaları birbirine bağlayan bir oynatıcı, kat planı ve deneysel bir 3B gezinti. MIT lisanslı, kendi bilgisayarınızda çalışan açık kaynak bir mühendislik projesi.";
+
+/**
+ * The owner's personal site, which defines the person and lists this project among their
+ * works. The structured data here points at those two nodes by `@id` instead of describing
+ * them again, so search engines and AI answer engines join this page to the same person and
+ * the same project they already know from www.bilalgurkansanli.com.
+ */
+export const OWNER_SITE = "https://www.bilalgurkansanli.com";
+export const OWNER_PERSON_ID = `${OWNER_SITE}/#person`;
+export const PROJECT_WORK_ID = `${OWNER_SITE}/#work-biosphere`;
+
+/**
+ * When the public pages last changed, for the sitemap's `lastmod`. Bump it with any change
+ * to the landing page or the guide; a date that moves on every build would tell crawlers
+ * nothing.
+ */
+export const SITE_UPDATED = "2026-12-18";
+
 /**
  * Built as the public project page only (`NEXT_PUBLIC_SITE_ONLY=1`): no engine stands behind
  * it, so the dashboard, capture and embed routes redirect to the guide (see next.config.ts)

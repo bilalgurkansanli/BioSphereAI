@@ -1,12 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { AUTHOR, OWNER_SITE, SITE_DESCRIPTION as DESCRIPTION } from "@/lib/project";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"], display: "swap" });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], display: "swap" });
-
-const DESCRIPTION =
-  "Telefonla çekilen bir oda videosundan 8K'ya kadar 360° panorama, odaları birbirine bağlayan bir oynatıcı, kat planı ve deneysel bir 3B gezinti. MIT lisanslı, kendi bilgisayarınızda çalışan açık kaynak bir mühendislik projesi.";
 
 export const metadata: Metadata = {
   title: {
@@ -15,7 +13,8 @@ export const metadata: Metadata = {
   },
   description: DESCRIPTION,
   applicationName: "BioSphere AI",
-  authors: [{ name: "bilalgurkansanli", url: "https://github.com/bilalgurkansanli" }],
+  authors: [{ name: AUTHOR.name, url: `${OWNER_SITE}/` }],
+  creator: AUTHOR.name,
   keywords: ["360", "panorama", "virtual tour", "sanal tur", "open source", "açık kaynak", "stitching", "three.js"],
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   openGraph: {
